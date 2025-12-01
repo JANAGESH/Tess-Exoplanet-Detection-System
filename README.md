@@ -103,7 +103,7 @@ dataset_summary.csv  # Main metadata summary file <br/>
 **🛠️ Installation** <br/>
 1. Create Virtual Environment (Optional) <br/>
 python -m venv .venv <br/>
-.venv\Scripts\activate      # Windows <br/>
+source .venv/Scripts/activate  # Windows <br/>
 source .venv/bin/activate   # Mac/Linux <br/>
 
 2. Install dependencies <br/>
